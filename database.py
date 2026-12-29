@@ -1,12 +1,15 @@
 import mysql.connector
 
-
 class Database:
     def connect(self):
-        connection=mysql.connector.connect(host="localhost",port=3307,user="root",password="Charitha@123",database="bookdb")
+        connection = mysql.connector.connect(
+            host="YOUR_HOST",
+            port=YOUR_PORT,
+            user="YOUR_USERNAME",
+            password="YOUR_PASSWORD",
+            database="YOUR_DATABASE"
+        )
         return connection
 
-db=Database()
+db = Database()
 connection = db.connect()
-
-

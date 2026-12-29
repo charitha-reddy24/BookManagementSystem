@@ -103,7 +103,7 @@ class BookManager:
 
 manager = BookManager()
 
-manager.add_book()
+#manager.add_book()
 manager.view_books()
-manager.delete_book()
-manager.update_book()
+#manager.delete_book()
+#manager.update_book()
